@@ -66,7 +66,8 @@ export DEEPSEEK_API_KEY=sk-xxxx
 | 7 | [突如其来 · 通玄 MCP](ch07-通玄-MCP) | `chapter/07-mcp` | `ch07` | 展厅预约拆成独立 MCP Server + MCP Client 远程发现与调用 + 错误分层 |
 | 8 | [震惊百里 · 入藏 RAG](ch08-入藏-RAG) | `chapter/08-rag` | `ch08` | 项目级知识库：元数据契约（projectId/docName/chunkIndex）+ 过滤检索 + 系统渲染出处 + 无依据拒答（不调模型） |
 | 9 | [或跃在渊 · ReactAgent](ch09-ReactAgent) | `chapter/09-react-agent` | `ch09` | ReactAgent 主脑 + 节点事件流 + 模型调用硬上界（显式结束）+ 工具边界有限重试 + 账本随主脑一起落 |
-| 10 | [双龙取水 · 百阵流程](ch10-百阵流程) | `chapter/10-workflow-agents` | `ch10` | 四类 Flow Agent 编排层：顺序（understanding→检索→回答）、并行（知识库∥业务系统 + 显式归并）、路由（售前/售后/兜底，单次分类）、循环（追问有界）+ 节点级埋点 |
+| 10 | [双龙取水 · 百阵流程](ch10-百阵流程) | `chapter/10-workflow-agents` | `ch10` | 四类 Flow Agent 编排层：顺序（理解→检索→回答）、并行（知识库∥业务系统 + 显式归并）、路由（售前/售后/兜底，单次分类）、循环（追问有界）+ 节点级埋点 |
+| 11 | [鱼跃于渊 · 图谱Graph](ch11-图谱Graph) | `chapter/11-graph-core` | `ch11` | 售后流程状态图：显式归约策略（APPEND/REPLACE）、并行汇合与条件边、interruptBefore 断点、MySQL 检查点（重启后可恢复）+ 图结构导出 |
 | 10～18 | 待做 |  |  |  |
 
 ## 六、写在最前面的三条判断
