@@ -115,7 +115,7 @@
 | 13 | 密云不雨 · 跨域A2A | 跨服务 A2A：知识 Agent 独立进程（独立库、独立 jar）；能力声明 + 任务生命周期 + 流式 + 版本协商；发现层可换（Nacos / 静态表），贯穿 traceId 可对账 | [第13掌 · Wiki](ch13-跨域A2A) ｜ [原文](https://cloud.tencent.com/developer/article/2752092) | [视频](https://cloud.tencent.com/developer/video/87784) |
 | 14 | 损则有孚 · 溯源源码 | 源码定位与协作：把「工具失败重试」的行为钉到 1.1.2.2 的模块→类→方法→调用者→行号，附最小复现与符合上游模板的 Issue 草稿；tag 与 main 的差异一并记录 | [第14掌 · Wiki](ch14-溯源源码) ｜ [原文](https://cloud.tencent.com/developer/article/2752091) | [视频](https://cloud.tencent.com/developer/video/87783) |
 | 15 | 龙战于野 · 试炼评测 | 五层测试与六类回归集：L2 把 mock 边界从 ChatModel 撤到 HTTP 层（断言我们发出去的请求）；L3 Testcontainers 起真实 MySQL；L4 真实输出快照重放；L5 真实模型在线评测并落可追溯记录（数据集版本/模型/时间/明细）+ Judge 校准 6/6 | [第15掌 · Wiki](ch15-试炼评测) ｜ [原文](https://cloud.tencent.com/developer/article/2752089) | [视频](https://cloud.tencent.com/developer/video/87782) |
-| 16 | 履霜冰至 · 立派服务 | 待做（文章与视频已发布） | [第16掌](https://cloud.tencent.com/developer/article/2752087) | [视频](https://cloud.tencent.com/developer/video/87781) |
+| 16 | 履霜冰至 · 立派服务 | 把「跑得通」收成「能交付」：依赖方向门禁（ArchUnit 6 条，第一次跑就抓到 ToolController 直连 repository）+ 启动期部署契约（缺密钥即启动失败并点名环境变量）+ 健康分组 liveness/readiness + SSE 心跳与有界异步执行器 + 生产边界（/internal/llm/v1 在 prod 下 404） | [第16掌 · Wiki](ch16-立派服务) ｜ [原文](https://cloud.tencent.com/developer/article/2752087) | [视频](https://cloud.tencent.com/developer/video/87781) |
 | 17 | 羝羊触藩 · 观星治理 | 待做（文章与视频已发布） | [第17掌](https://cloud.tencent.com/developer/article/2752086) | [视频](https://cloud.tencent.com/developer/video/87797) |
 | 18 | 神龙摆尾 · 登云K8s | 待做（文章与视频已发布） | [第18掌](https://cloud.tencent.com/developer/article/2752084) | [视频](https://cloud.tencent.com/developer/video/87795) |
 
