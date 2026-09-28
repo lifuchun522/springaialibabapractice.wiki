@@ -38,6 +38,6 @@ $ ./mvnw -B -ntp clean verify
 
 ---
 
-返回 [Home](Home) ｜ 下一掌：第 12 掌（待做）
+返回 [Home](Home) ｜ 下一掌：[第 12 掌](ch12-分身多Agent)
 
 > 本掌与文章口径的差异、以及实测中发现的坑，都写在仓库的 `docs/ch11-验收记录.md` 里，不做粉饰。

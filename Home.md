@@ -68,6 +68,7 @@ export DEEPSEEK_API_KEY=sk-xxxx
 | 9 | [或跃在渊 · ReactAgent](ch09-ReactAgent) | `chapter/09-react-agent` | `ch09` | ReactAgent 主脑 + 节点事件流 + 模型调用硬上界（显式结束）+ 工具边界有限重试 + 账本随主脑一起落 |
 | 10 | [双龙取水 · 百阵流程](ch10-百阵流程) | `chapter/10-workflow-agents` | `ch10` | 四类 Flow Agent 编排层：顺序（理解→检索→回答）、并行（知识库∥业务系统 + 显式归并）、路由（售前/售后/兜底，单次分类）、循环（追问有界）+ 节点级埋点 |
 | 11 | [鱼跃于渊 · 图谱Graph](ch11-图谱Graph) | `chapter/11-graph-core` | `ch11` | 售后流程状态图：显式归约策略（APPEND/REPLACE）、并行汇合与条件边、interruptBefore 断点、MySQL 检查点（重启后可恢复）+ 图结构导出 |
+| 12 | [时乘六龙 · 分身多Agent](ch12-分身多Agent) | `chapter/12-multi-agent` | `ch12` | 多 Agent 协作：接待/知识/业务三角色各带自己的提示词、工具与记忆；Router 定首跳、角色自主 handoff、max-hops 收敛 |
 | 10～18 | 待做 |  |  |  |
 
 ## 六、写在最前面的三条判断
