@@ -3,6 +3,7 @@
 | 项 | 值 |
 |----|----|
 | 系列文章 | <https://cloud.tencent.com/developer/article/2752094> |
+| 配套视频 | <https://cloud.tencent.com/developer/video/87786> |
 | 分支 | `chapter/11-graph-core` |
 | PR | [#38](https://github.com/lifuchun522/springaialibabapractice/pull/38) |
 | 标签 | `ch11` |

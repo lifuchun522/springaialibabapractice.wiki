@@ -3,6 +3,7 @@
 | 项 | 值 |
 |----|----|
 | 系列文章 | <https://cloud.tencent.com/developer/article/2752097> |
+| 配套视频 | <https://cloud.tencent.com/developer/video/87789> |
 | 分支 | `chapter/08-rag` |
 | PR | [#19](https://github.com/lifuchun522/springaialibabapractice/pull/19) |
 | 标签 | `ch08` |

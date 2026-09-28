@@ -3,6 +3,7 @@
 | 项 | 值 |
 |----|----|
 | 系列文章 | <https://cloud.tencent.com/developer/article/2752101> |
+| 配套视频 | <https://cloud.tencent.com/developer/video/87790> |
 | 分支 | `chapter/07-mcp` |
 | PR | [#16](https://github.com/lifuchun522/springaialibabapractice/pull/16) |
 | 标签 | `ch07` |
@@ -36,6 +37,6 @@ $ ./mvnw -B -ntp clean test
 
 ---
 
-返回 [Home](Home) ｜ 下一掌：[第 8 掌](ch08-入藏 RAG)
+返回 [Home](Home) ｜ 下一掌：[第 8 掌](ch08-入藏-RAG)
 
 > 本掌与文章口径的差异、以及实测中发现的坑，都写在仓库的 `docs/ch07-验收记录.md` 里，不做粉饰。

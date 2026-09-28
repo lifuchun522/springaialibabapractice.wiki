@@ -3,6 +3,7 @@
 | 项 | 值 |
 |----|----|
 | 系列文章 | <https://cloud.tencent.com/developer/article/2752096> |
+| 配套视频 | <https://cloud.tencent.com/developer/video/87788> |
 | 分支 | `chapter/09-react-agent` |
 | PR | [#26](https://github.com/lifuchun522/springaialibabapractice/pull/26) |
 | 标签 | `ch09` |

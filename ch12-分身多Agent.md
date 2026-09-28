@@ -3,6 +3,7 @@
 | 项 | 值 |
 |----|----|
 | 系列文章 | <https://cloud.tencent.com/developer/article/2752093> |
+| 配套视频 | <https://cloud.tencent.com/developer/video/87785> |
 | 分支 | `chapter/12-multi-agent` |
 | PR | [#40](https://github.com/lifuchun522/springaialibabapractice/pull/40) |
 | 标签 | `ch12` |
@@ -32,6 +33,6 @@ $ ./mvnw -B -ntp clean verify
 
 ---
 
-返回 [Home](Home) ｜ 下一掌：第 13 掌（待做）
+返回 [Home](Home) ｜ 下一掌：第 13 掌（代码待落地，[文章](https://cloud.tencent.com/developer/article/2752092)与视频已发布）
 
 > 本掌与文章口径的差异、以及实测中发现的坑，都写在仓库的 `docs/ch12-验收记录.md` 里，不做粉饰。
