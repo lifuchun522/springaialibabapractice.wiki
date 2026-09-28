@@ -112,7 +112,7 @@
 | 10 | 双龙取水 · 百阵流程 | 四类 Flow Agent 编排层：顺序（理解→检索→回答）、并行（知识库∥业务系统 + 显式归并）、路由（售前/售后/兜底，单次分类）、循环（追问有界）+ 节点级埋点 | [▶ 视频](https://cloud.tencent.com/developer/video/87787) | [第10掌 · Wiki](ch10-百阵流程) ｜ [原文](https://cloud.tencent.com/developer/article/2752095) |
 | 11 | 鱼跃于渊 · 图谱Graph | 售后流程状态图：显式归约策略（APPEND/REPLACE）、并行汇合与条件边、interruptBefore 断点、MySQL 检查点（重启后可恢复）+ 图结构导出 | [▶ 视频](https://cloud.tencent.com/developer/video/87786) | [第11掌 · Wiki](ch11-图谱Graph) ｜ [原文](https://cloud.tencent.com/developer/article/2752094) |
 | 12 | 时乘六龙 · 分身多Agent | 多 Agent 协作：接待/知识/业务三角色各带自己的提示词、工具与记忆；Router 定首跳、角色自主 handoff、max-hops 收敛 | [▶ 视频](https://cloud.tencent.com/developer/video/87785) | [第12掌 · Wiki](ch12-分身多Agent) ｜ [原文](https://cloud.tencent.com/developer/article/2752093) |
-| 13 | 密云不雨 · 跨域A2A | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87784) | [第13掌](https://cloud.tencent.com/developer/article/2752092) |
+| 13 | 密云不雨 · 跨域A2A | 跨服务 A2A：知识 Agent 独立进程（独立库、独立 jar）；能力声明 + 任务生命周期 + 流式 + 版本协商；发现层可换（Nacos / 静态表），贯穿 traceId 可对账 | [▶ 视频](https://cloud.tencent.com/developer/video/87784) | [第13掌 · Wiki](ch13-跨域A2A) ｜ [原文](https://cloud.tencent.com/developer/article/2752092) |
 | 14 | 损则有孚 · 溯源源码 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87783) | [第14掌](https://cloud.tencent.com/developer/article/2752091) |
 | 15 | 龙战于野 · 试炼评测 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87782) | [第15掌](https://cloud.tencent.com/developer/article/2752089) |
 | 16 | 履霜冰至 · 立派服务 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87781) | [第16掌](https://cloud.tencent.com/developer/article/2752087) |
