@@ -33,7 +33,7 @@
 如果你现在的代码长这样，这篇就是写给你的：
 
 - System Prompt 拼在 Controller 的字符串里，运营改一句话要发一次版；
-- 会话状态躺在一个 `ConcurrentHashMap`，两个浏览器同时打开就串线；
+- 会话状态躺在一个 `ConcurrentHashMap`，两个浏览器页签同时打开就串线；
 - 想加"查订单"就加一段 `if-else`，加完 RAG 再加一段，加完多 Agent 再 `role` 字段；
 - 模型换供应商，改的是 `import` 语句，不是配置；
 - 出问题只能看到最终那段文本，看不到走了哪个工具、检索到什么、哪一步走的哪条分支。
@@ -98,26 +98,26 @@
 >
 > 文章与视频**均已发布在腾讯云开发者社区**，点击即可打开；视频为竖屏成片，单集 3～5 分钟。
 
-| 掌 | 主题 | 这一掌交付什么 | 视频（腾讯云社区） | 文章（腾讯云社区） |
+| 掌 | 主题 | 这一掌交付什么 | 读文章 | 看视频 |
 | --- | --- | --- | --- | --- |
-| 1 | 亢龙有悔 · 识势选型 | 五层架构与选型判据 + 以 ChatClient 为唯一出口的最小骨架（DeepSeek 单通道） | [▶ 视频](https://cloud.tencent.com/developer/video/87798) | [第1掌 · Wiki](ch01-识势选型) ｜ [原文](https://cloud.tencent.com/developer/article/2752108) |
-| 2 | 飞龙在天 · 筑基环境 | Maven Wrapper + enforcer 基线门禁（JDK/Maven/依赖收敛）+ 新机器环境自检脚本 | [▶ 视频](https://cloud.tencent.com/developer/video/87796) | [第2掌 · Wiki](ch02-筑基环境) ｜ [原文](https://cloud.tencent.com/developer/article/2752106) |
-| 3 | 见龙在田 · 数字人底座 | 三张最小表 + 注册登录 + 项目 CRUD + 运行页 + 文本问答与 Bridge 契约端点 | [▶ 视频](https://cloud.tencent.com/developer/video/87794) | [第3掌 · Wiki](ch03-数字人底座) ｜ [原文](https://cloud.tencent.com/developer/article/2752105) |
-| 4 | 鸿渐于陆 · 御模对话 | provider 进数据 + 模型目录 + ChatOptionsFactory 收口 + 五类模型错误确定响应 | [▶ 视频](https://cloud.tencent.com/developer/video/87793) | [第4掌 · Wiki](ch04-御模对话) ｜ [原文](https://cloud.tencent.com/developer/article/2752104) |
-| 5 | 潜龙勿用 · 藏忆流式 | 会话记忆（conversationId 三层键）+ SSE 流式 + 消息账本四态（完成/取消/失败） | [▶ 视频](https://cloud.tencent.com/developer/video/87792) | [第5掌 · Wiki](ch05-藏忆流式) ｜ [原文](https://cloud.tencent.com/developer/article/2752103) |
-| 6 | 利涉大川 · 御器工具 | 只读/写工具分流 + enum 白名单 Schema + 人类确认门禁 + 工具审计与超时边界 | [▶ 视频](https://cloud.tencent.com/developer/video/87791) | [第6掌 · Wiki](ch06-御器工具) ｜ [原文](https://cloud.tencent.com/developer/article/2752102) |
-| 7 | 突如其来 · 通玄 MCP | 展厅预约拆成独立 MCP Server + MCP Client 远程发现与调用 + 错误分层 | [▶ 视频](https://cloud.tencent.com/developer/video/87790) | [第7掌 · Wiki](ch07-通玄-MCP) ｜ [原文](https://cloud.tencent.com/developer/article/2752101) |
-| 8 | 震惊百里 · 入藏 RAG | 项目级知识库：元数据契约（projectId/docName/chunkIndex）+ 过滤检索 + 系统渲染出处 + 无依据拒答（不调模型） | [▶ 视频](https://cloud.tencent.com/developer/video/87789) | [第8掌 · Wiki](ch08-入藏-RAG) ｜ [原文](https://cloud.tencent.com/developer/article/2752097) |
-| 9 | 或跃在渊 · ReactAgent | ReactAgent 主脑 + 节点事件流 + 模型调用硬上界（显式结束）+ 工具边界有限重试 + 账本随主脑一起落 | [▶ 视频](https://cloud.tencent.com/developer/video/87788) | [第9掌 · Wiki](ch09-ReactAgent) ｜ [原文](https://cloud.tencent.com/developer/article/2752096) |
-| 10 | 双龙取水 · 百阵流程 | 四类 Flow Agent 编排层：顺序（理解→检索→回答）、并行（知识库∥业务系统 + 显式归并）、路由（售前/售后/兜底，单次分类）、循环（追问有界）+ 节点级埋点 | [▶ 视频](https://cloud.tencent.com/developer/video/87787) | [第10掌 · Wiki](ch10-百阵流程) ｜ [原文](https://cloud.tencent.com/developer/article/2752095) |
-| 11 | 鱼跃于渊 · 图谱Graph | 售后流程状态图：显式归约策略（APPEND/REPLACE）、并行汇合与条件边、interruptBefore 断点、MySQL 检查点（重启后可恢复）+ 图结构导出 | [▶ 视频](https://cloud.tencent.com/developer/video/87786) | [第11掌 · Wiki](ch11-图谱Graph) ｜ [原文](https://cloud.tencent.com/developer/article/2752094) |
-| 12 | 时乘六龙 · 分身多Agent | 多 Agent 协作：接待/知识/业务三角色各带自己的提示词、工具与记忆；Router 定首跳、角色自主 handoff、max-hops 收敛 | [▶ 视频](https://cloud.tencent.com/developer/video/87785) | [第12掌 · Wiki](ch12-分身多Agent) ｜ [原文](https://cloud.tencent.com/developer/article/2752093) |
-| 13 | 密云不雨 · 跨域A2A | 跨服务 A2A：知识 Agent 独立进程（独立库、独立 jar）；能力声明 + 任务生命周期 + 流式 + 版本协商；发现层可换（Nacos / 静态表），贯穿 traceId 可对账 | [▶ 视频](https://cloud.tencent.com/developer/video/87784) | [第13掌 · Wiki](ch13-跨域A2A) ｜ [原文](https://cloud.tencent.com/developer/article/2752092) |
-| 14 | 损则有孚 · 溯源源码 | 源码定位与协作：把「工具失败重试」的行为钉到 1.1.2.2 的模块→类→方法→调用者→行号，附最小复现与符合上游模板的 Issue 草稿；tag 与 main 的差异一并记录 | [▶ 视频](https://cloud.tencent.com/developer/video/87783) | [第14掌 · Wiki](ch14-溯源源码) ｜ [原文](https://cloud.tencent.com/developer/article/2752091) |
-| 15 | 龙战于野 · 试炼评测 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87782) | [第15掌](https://cloud.tencent.com/developer/article/2752089) |
-| 16 | 履霜冰至 · 立派服务 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87781) | [第16掌](https://cloud.tencent.com/developer/article/2752087) |
-| 17 | 羝羊触藩 · 观星治理 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87797) | [第17掌](https://cloud.tencent.com/developer/article/2752086) |
-| 18 | 神龙摆尾 · 登云K8s | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87795) | [第18掌](https://cloud.tencent.com/developer/article/2752084) |
+| 1 | 亢龙有悔 · 识势选型 | 五层架构与选型判据 + 以 ChatClient 为唯一出口的最小骨架（DeepSeek 单通道） | [第1掌 · Wiki](ch01-识势选型) ｜ [原文](https://cloud.tencent.com/developer/article/2752108) | [视频](https://cloud.tencent.com/developer/video/87798) |
+| 2 | 飞龙在天 · 筑基环境 | Maven Wrapper + enforcer 基线门禁（JDK/Maven/依赖收敛）+ 新机器环境自检脚本 | [第2掌 · Wiki](ch02-筑基环境) ｜ [原文](https://cloud.tencent.com/developer/article/2752106) | [视频](https://cloud.tencent.com/developer/video/87796) |
+| 3 | 见龙在田 · 数字人底座 | 三张最小表 + 注册登录 + 项目 CRUD + 运行页 + 文本问答与 Bridge 契约端点 | [第3掌 · Wiki](ch03-数字人底座) ｜ [原文](https://cloud.tencent.com/developer/article/2752105) | [视频](https://cloud.tencent.com/developer/video/87794) |
+| 4 | 鸿渐于陆 · 御模对话 | provider 进数据 + 模型目录 + ChatOptionsFactory 收口 + 五类模型错误确定响应 | [第4掌 · Wiki](ch04-御模对话) ｜ [原文](https://cloud.tencent.com/developer/article/2752104) | [视频](https://cloud.tencent.com/developer/video/87793) |
+| 5 | 潜龙勿用 · 藏忆流式 | 会话记忆（conversationId 三层键）+ SSE 流式 + 消息账本四态（完成/取消/失败） | [第5掌 · Wiki](ch05-藏忆流式) ｜ [原文](https://cloud.tencent.com/developer/article/2752103) | [视频](https://cloud.tencent.com/developer/video/87792) |
+| 6 | 利涉大川 · 御器工具 | 只读/写工具分流 + enum 白名单 Schema + 人类确认门禁 + 工具审计与超时边界 | [第6掌 · Wiki](ch06-御器工具) ｜ [原文](https://cloud.tencent.com/developer/article/2752102) | [视频](https://cloud.tencent.com/developer/video/87791) |
+| 7 | 突如其来 · 通玄 MCP | 展厅预约拆成独立 MCP Server + MCP Client 远程发现与调用 + 错误分层 | [第7掌 · Wiki](ch07-通玄-MCP) ｜ [原文](https://cloud.tencent.com/developer/article/2752101) | [视频](https://cloud.tencent.com/developer/video/87790) |
+| 8 | 震惊百里 · 入藏 RAG | 项目级知识库：元数据契约（projectId/docName/chunkIndex）+ 过滤检索 + 系统渲染出处 + 无依据拒答（不调模型） | [第8掌 · Wiki](ch08-入藏-RAG) ｜ [原文](https://cloud.tencent.com/developer/article/2752097) | [视频](https://cloud.tencent.com/developer/video/87789) |
+| 9 | 或跃在渊 · ReactAgent | ReactAgent 主脑 + 节点事件流 + 模型调用硬上界（显式结束）+ 工具边界有限重试 + 账本随主脑一起落 | [第9掌 · Wiki](ch09-ReactAgent) ｜ [原文](https://cloud.tencent.com/developer/article/2752096) | [视频](https://cloud.tencent.com/developer/video/87788) |
+| 10 | 双龙取水 · 百阵流程 | 四类 Flow Agent 编排层：顺序（理解→检索→回答）、并行（知识库∥业务系统 + 显式归并）、路由（售前/售后/兜底，单次分类）、循环（追问有界）+ 节点级埋点 | [第10掌 · Wiki](ch10-百阵流程) ｜ [原文](https://cloud.tencent.com/developer/article/2752095) | [视频](https://cloud.tencent.com/developer/video/87787) |
+| 11 | 鱼跃于渊 · 图谱Graph | 售后流程状态图：显式归约策略（APPEND/REPLACE）、并行汇合与条件边、interruptBefore 断点、MySQL 检查点（重启后可恢复）+ 图结构导出 | [第11掌 · Wiki](ch11-图谱Graph) ｜ [原文](https://cloud.tencent.com/developer/article/2752094) | [视频](https://cloud.tencent.com/developer/video/87786) |
+| 12 | 时乘六龙 · 分身多Agent | 多 Agent 协作：接待/知识/业务三角色各带自己的提示词、工具与记忆；Router 定首跳、角色自主 handoff、max-hops 收敛 | [第12掌 · Wiki](ch12-分身多Agent) ｜ [原文](https://cloud.tencent.com/developer/article/2752093) | [视频](https://cloud.tencent.com/developer/video/87785) |
+| 13 | 密云不雨 · 跨域A2A | 跨服务 A2A：知识 Agent 独立进程（独立库、独立 jar）；能力声明 + 任务生命周期 + 流式 + 版本协商；发现层可换（Nacos / 静态表），贯穿 traceId 可对账 | [第13掌 · Wiki](ch13-跨域A2A) ｜ [原文](https://cloud.tencent.com/developer/article/2752092) | [视频](https://cloud.tencent.com/developer/video/87784) |
+| 14 | 损则有孚 · 溯源源码 | 源码定位与协作：把「工具失败重试」的行为钉到 1.1.2.2 的模块→类→方法→调用者→行号，附最小复现与符合上游模板的 Issue 草稿；tag 与 main 的差异一并记录 | [第14掌 · Wiki](ch14-溯源源码) ｜ [原文](https://cloud.tencent.com/developer/article/2752091) | [视频](https://cloud.tencent.com/developer/video/87783) |
+| 15 | 龙战于野 · 试炼评测 | 待做（文章与视频已发布） | [第15掌](https://cloud.tencent.com/developer/article/2752089) | [视频](https://cloud.tencent.com/developer/video/87782) |
+| 16 | 履霜冰至 · 立派服务 | 待做（文章与视频已发布） | [第16掌](https://cloud.tencent.com/developer/article/2752087) | [视频](https://cloud.tencent.com/developer/video/87781) |
+| 17 | 羝羊触藩 · 观星治理 | 待做（文章与视频已发布） | [第17掌](https://cloud.tencent.com/developer/article/2752086) | [视频](https://cloud.tencent.com/developer/video/87797) |
+| 18 | 神龙摆尾 · 登云K8s | 待做（文章与视频已发布） | [第18掌](https://cloud.tencent.com/developer/article/2752084) | [视频](https://cloud.tencent.com/developer/video/87795) |
 
 ---
 
@@ -153,7 +153,7 @@
 
 视频与文章在社区里互为配套：打开任意一集视频，都能顺着同一掌的文章找到这一掌的完整工程细节；反过来从文章进来，也能直接跳到对应那一集视频。
 
-> 单集直链就在上面的目录表里；也可以直接在腾讯云开发者社区搜「降SpringAI阿里」看全部 18 集。
+> 两种翻法都行：**按掌看**——上面的目录表里每掌一行，左列读文章、右列看视频；**按序看**——从第 1 掌开始，先看视频拿到这一掌的取舍，再读文章落代码。也可以直接在腾讯云开发者社区搜「降SpringAI阿里」看全部 18 集。
 
 ---
 
@@ -209,18 +209,23 @@
 | 模型通道 | DeepSeek（OpenAI 兼容） | 只留一条**可验证**的通道 |
 | 依赖一致性 | enforcer `dependencyConvergence` | 已三次拦住真实版本分叉 |
 
-### 怎么跑起来
+### 怎么跑起来（一条命令）
+
+**不需要装 JDK / Maven，也不用先建库**：镜像从源码自己编译，MySQL 一起起，Flyway 迁移在容器里跑完。
 
 ```bash
-# 测试（离线：H2 内存库 + 假 ChatModel，不需要密钥、不需要数据库）
-./mvnw -B -ntp clean test
+git clone https://github.com/lifuchun522/springaialibabapractice.git
+cd springaialibabapractice/deploy
 
-# 运行（需要一个 MySQL 8；第 7 掌起还要单独起 MCP Server）
-docker run -d --name dh-mysql -e MYSQL_ROOT_PASSWORD=root \
-  -e MYSQL_DATABASE=digital_human -p 33079:3306 mysql:8
 export DEEPSEEK_API_KEY=sk-xxxx
-./mvnw -pl digital-human spring-boot:run
+docker compose -f docker-compose.quickstart.yml up -d --build
 ```
+
+然后用**浏览器**打开 <http://localhost:8080/run/1>——这一屏上的标题、开场白、模型名全都来自数据库：
+
+![数字人运行页](https://github.com/lifuchun522/springaialibabapractice/raw/main/docs/images/quickstart-run-page.png)
+
+只想跑测试（离线，不需要密钥与数据库）：`./mvnw -B -ntp test`。
 
 ### 仓库结构
 
