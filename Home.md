@@ -113,7 +113,7 @@
 | 11 | 鱼跃于渊 · 图谱Graph | 售后流程状态图：显式归约策略（APPEND/REPLACE）、并行汇合与条件边、interruptBefore 断点、MySQL 检查点（重启后可恢复）+ 图结构导出 | [▶ 视频](https://cloud.tencent.com/developer/video/87786) | [第11掌 · Wiki](ch11-图谱Graph) ｜ [原文](https://cloud.tencent.com/developer/article/2752094) |
 | 12 | 时乘六龙 · 分身多Agent | 多 Agent 协作：接待/知识/业务三角色各带自己的提示词、工具与记忆；Router 定首跳、角色自主 handoff、max-hops 收敛 | [▶ 视频](https://cloud.tencent.com/developer/video/87785) | [第12掌 · Wiki](ch12-分身多Agent) ｜ [原文](https://cloud.tencent.com/developer/article/2752093) |
 | 13 | 密云不雨 · 跨域A2A | 跨服务 A2A：知识 Agent 独立进程（独立库、独立 jar）；能力声明 + 任务生命周期 + 流式 + 版本协商；发现层可换（Nacos / 静态表），贯穿 traceId 可对账 | [▶ 视频](https://cloud.tencent.com/developer/video/87784) | [第13掌 · Wiki](ch13-跨域A2A) ｜ [原文](https://cloud.tencent.com/developer/article/2752092) |
-| 14 | 损则有孚 · 溯源源码 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87783) | [第14掌](https://cloud.tencent.com/developer/article/2752091) |
+| 14 | 损则有孚 · 溯源源码 | 源码定位与协作：把「工具失败重试」的行为钉到 1.1.2.2 的模块→类→方法→调用者→行号，附最小复现与符合上游模板的 Issue 草稿；tag 与 main 的差异一并记录 | [▶ 视频](https://cloud.tencent.com/developer/video/87783) | [第14掌 · Wiki](ch14-溯源源码) ｜ [原文](https://cloud.tencent.com/developer/article/2752091) |
 | 15 | 龙战于野 · 试炼评测 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87782) | [第15掌](https://cloud.tencent.com/developer/article/2752089) |
 | 16 | 履霜冰至 · 立派服务 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87781) | [第16掌](https://cloud.tencent.com/developer/article/2752087) |
 | 17 | 羝羊触藩 · 观星治理 | 待做（文章与视频已发布） | [▶ 视频](https://cloud.tencent.com/developer/video/87797) | [第17掌](https://cloud.tencent.com/developer/article/2752086) |

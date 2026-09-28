@@ -36,6 +36,6 @@ $ ./mvnw -B -ntp clean verify
 
 ---
 
-返回 [Home](Home) ｜ 下一掌：第 14 掌（代码待落地，[文章](https://cloud.tencent.com/developer/article/2752091)与视频已发布）
+返回 [Home](Home) ｜ 下一掌：[第 14 掌](ch14-溯源源码)
 
 > 本掌与文章口径的差异、以及实测中发现的坑，都写在仓库的 `docs/ch13-验收记录.md` 里，不做粉饰。
